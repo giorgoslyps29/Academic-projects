@@ -36,4 +36,4 @@ Welcome to my portfolio of selected academic and research projects focusing on i
 ### 5. Organizational Corruption & Workplace Ethics Research
 - **Institution:** University of Macedonia
 - **Summary:** Conducted a primary survey across 13 Greek businesses examining organizational culture, fairness, nepotism, corruption practices, and Organizational Citizenship Behavior (OCB), benchmarking findings against Eurostat, Eurobarometer, and CPI data.
-- **File:** [Organizational Corruption & Workplace Ethics Research.pdf](./Organizational Corruption & Workplace Ethics Research.docx)
+**File:** [Organizational Corruption & Workplace Ethics Research.docx](./Organizational%20Corruption%20&%20Workplace%20Ethics%20Research.docx)
